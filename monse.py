@@ -1,0 +1,7 @@
+print("Barbara Monserrath Flores Ramirez")
+print("Mis foltalezas son:Aprendo las cosas rapido")
+print("Mis debilidades son:Me pongo nerviosa muy rapido")
+print("Mis gustos son: El futbol")
+print("No tengo un artista ni musica definida")
+print("Las actividdes que realice en mis vacaciones fuero que sali de viaje con mi papá a Queretaro a dejar un viaje de papas a la central de abastos de Queretaro ")
+print("Mi estado de animo hahora es tranquilidad ")
